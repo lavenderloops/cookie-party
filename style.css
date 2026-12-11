@@ -1,20 +1,115 @@
-.cookie-container {
-    border-style: solid;
-    border-image: url("img/galettitas.png") 7 fill round;
-    border-width: 15px;
-    width: 800px;
+:root {
+    --kylie: #d1b187;
+    --vibrant-brown: #c77b58;
+    --terracotta: #ae5d40;
+    --strong-brown: #512611;
+    --rosewood: #79444a;
+    --matterhorn: #4b3d44;
+    --rich-tan: #ba9158; 
+    --sand: #d2c9a5;
+    --jade: #8caba1;
+    --teal: #4b726e;
+    --don: #574852;
+    --red-grey: #847875;
+    --desert: #ab9b8e;
+    --antique-white: #FAEBD7; 
 }
 
-.contents {
-    background-color: antiquewhite;
-    border-radius: 12px;
-    width: 100%;
+/* Main Colors: 
+Text: strong-brown
+Background: antique white
+*/
+
+@font-face {
+    font-family: basteleur;
+    src: url(/font/Basteleur-Bold.otf);
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: basteleur;
+    src: url(/font/Basteleur-Moonlight.otf);
+    font-weight: normal;
+}
+
+h1, 
+h2, 
+h3 {
+    font-family: basteleur;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h4 {
+    font-family: basteleur;
+    font-weight: bold;
+}
+
+p {
+    font-family: basteleur;
+    font-weight: normal;
+}
+
+html {
+    scrollbar-color: var(--strong-brown) var(--teal);
+    scrollbar-width: thin;
+}
+
+.container {
+    color: var(--strong-brown);
+    width: 800px;
+    border-image: url(/img/galettitas.png) 8 round;
+    padding: 24px;
+    margin: auto;
 }
 
 .header {
-    width: 100%;
+padding-bottom: 48px;
 }
 
 .header img {
     width: 100%;
+}
+
+.title {
+    background-color: var(--antique-white);
+    border: 2px solid var(--strong-brown);
+    border-radius: 4px;
+    text-align: center;
+    
+    padding: 12px 24px;
+    line-height: 12px;
+    
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    top: 120px;
+    width: fit-content;
+    
+    z-index: 1;
+}
+
+.content {
+    display: flex;
+    gap: 8px;
+}
+
+.content > div {
+    border: 1px solid var(--rosewood);
+}
+
+.cookie-list {
+    direction: rtl;
+    width: 30%;
+    overflow-y: scroll;
+}
+
+.cookie-list ul {
+    direction: ltr;
+}
+
+.recipe-card {
+    width: 70%;
 }
